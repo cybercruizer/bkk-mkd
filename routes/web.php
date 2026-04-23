@@ -5,6 +5,7 @@ use Illuminate\Support\Facades\Route;
 Route::livewire('/', 'pages::home')->name('home');
 Route::livewire('/register', 'pages::auth.register')->name('register');
 Route::livewire('/login', 'pages::auth.login')->name('login');
+Route::livewire('/perusahaan', 'pages::perusahaan.index')->name('perusahaan.index');
 
 Route::middleware('auth')->group(function () {
     // Dashboard (Tersedia untuk semua role)
